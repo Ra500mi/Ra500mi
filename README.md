@@ -1,16 +1,16 @@
-## Hi there 👋
+# Rami Majed Almansouri · رامي ماجد المنصوري
 
-<!--
-**Ra500mi/Ra500mi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Saudi student researcher, innovator, and entrepreneur from Jeddah.
+طالب سعودي من جدة، باحث ومبتكر ورائد أعمال.
 
-Here are some ideas to get you started:
+- 🏆 Distinguished Student Award, 2026 Gulf Education Awards (Hamdan Bin Rashid Al Maktoum Foundation)
+- 🥇 1st place in Saudi Arabia, RoboRAVE International (Innovation & Entrepreneurship), qualified for the international finals in Japan
+- 💼 CEO of Afaq Import and SHADE
+- 🎓 Al-Faisaliah Secondary School for the Gifted · Mawhiba student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Projects:** LeafPack · Smart Eco Coating · MOFs for carbon capture · GlucoMind AI  
+**Skills:** Python · Java · C++ · AI & Data Analysis · Web Development
+
+🌐 Portfolio: https://v0-ramiportfolio.vercel.app  
+👤 Who is Rami?: https://v0-ramiportfolio.vercel.app/en/about  
+💼 LinkedIn: https://www.linkedin.com/in/ramialmansouri/
