@@ -1,7 +1,8 @@
 # Rami Majed Almansouri · رامي ماجد المنصوري
 
 Saudi student researcher, innovator, and entrepreneur from Jeddah.
-طالب سعودي من جدة، باحث ومبتكر ورائد أعمال.
+
+<p dir="rtl">طالب سعودي من جدة، باحث ومبتكر ورائد أعمال.</p>
 
 - 🏆 Distinguished Student Award, 2026 Gulf Education Awards (Hamdan Bin Rashid Al Maktoum Foundation)
 - 🥇 1st place in Saudi Arabia, RoboRAVE International (Innovation & Entrepreneurship), qualified for the international finals in Japan
