@@ -25,7 +25,7 @@
 
 ### 📌 Featured project
 
-**[ramiportfolio](https://github.com/Ra500mi/ramiportfolio)**: my bilingual Arabic/English portfolio, with an interactive 3D business card, a guest signature book with an admin dashboard (Supabase), and a full SEO and AI-search setup. Built with Next.js 16 and TypeScript.
+**[My portfolio site](https://v0-ramiportfolio.vercel.app)**: a bilingual Arabic/English site with an interactive 3D business card, a guest signature book with an admin dashboard (Supabase), and a full SEO and AI-search setup. Built with Next.js 16 and TypeScript.
 
 ### 🔬 Research projects
 
